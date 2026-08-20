@@ -1,0 +1,371 @@
+Script started on 2026-08-20 11:12:51+03:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="167" LINES="14"]
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venvbott/bin/activate 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venvbott/bin/activate 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venvbott/bin/activate 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ python3 main.py
+[?2004lTraceback (most recent call last):
+  File "/home/mahdi/Documents/Documents/slap_bot v2/slap_bot_V2/main.py", line 22, in <module>
+    from data.market_data import MarketDataFetcher
+  File "/home/mahdi/Documents/Documents/slap_bot v2/slap_bot_V2/data/market_data.py", line 13, in <module>
+    import ccxt
+ModuleNotFoundError: No module named 'ccxt'
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ 
+[?2004l[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source /venvbott/bin/activate 
+[?2004lbash: /venvbott/bin/activate: No such file or directory
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source /venvbott/bin/activate [1P
+[?2004lCommand 'Script' not found, did you mean:
+  command 'script' from deb bsdutils (1:2.39.3-9ubuntu6.5)
+Try: sudo apt install <deb name>
+[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+bash: venvbott/bin/activate: line 19: syntax error near unexpected token `most'
+bash: venvbott/bin/activate: line 19: `[?2004lTraceback (most recent call last):'
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venvbott/bin/activate 
+[?2004lCommand 'Script' not found, did you mean:
+  command 'script' from deb bsdutils (1:2.39.3-9ubuntu6.5)
+Try: sudo apt install <deb name>
+[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+bash: venvbott/bin/activate: line 19: syntax error near unexpected token `most'
+bash: venvbott/bin/activate: line 19: `[?2004lTraceback (most recent call last):'
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venvbott/bin/activate [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lCommand 'Script' not found, did you mean:
+  command 'script' from deb bsdutils (1:2.39.3-9ubuntu6.5)
+Try: sudo apt install <deb name>
+[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+^Cmahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+^Cmahdi@mahdi-Aspire-A515-57:: command not found
+^Cbash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+^C32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+bash: venvbott/bin/activate: line 19: syntax error near unexpected token `most'
+bash: venvbott/bin/activate: line 19: `[?2004lTraceback (most recent call last):'
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venvbott/bin/activate [C[1@-
+[?2004lCommand 'Script' not found, did you mean:
+  command 'script' from deb bsdutils (1:2.39.3-9ubuntu6.5)
+Try: sudo apt install <deb name>
+[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+bash: venv-bott/bin/activate: line 19: syntax error near unexpected token `most'
+bash: venv-bott/bin/activate: line 19: `[?2004lTraceback (most recent call last):'
+[?2004h]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ [K]0;mahdi@mahdi-Aspire-A515-57: ~/Documents/Documents/slap_bot v2/slap_bot_V2[01;32mmahdi@mahdi-Aspire-A515-57[00m:[01;34m~/Documents/Documents/slap_bot v2/slap_bot_V2[00m$ source venv-bott/bin/activate [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7msource venv-bott/bin/activate[27msource venv-bott/bin/activate
+[?2004lCommand 'Script' not found, did you mean:
+  command 'script' from deb bsdutils (1:2.39.3-9ubuntu6.5)
+Try: sudo apt install <deb name>
+[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Documents/Documents/slap_bot: No such file or directory
+[?2004l[?2004h]0: command not found
+mahdi@mahdi-Aspire-A515-57:: command not found
+32mmahdi@mahdi-Aspire-A515-57[00m:[01: command not found
+bash: 34m~/Docum
