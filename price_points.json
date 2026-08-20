@@ -1,0 +1,12 @@
+{
+  "points": [
+    {"price": 240.0, "timeframe": "1D", "importance": "very_high", "label": "major_resistance"},
+    {"price": 195.0, "timeframe": "1D", "importance": "very_high", "label": "major_support"},
+    {"price": 220.0, "timeframe": "4H", "importance": "high", "label": "4h_resistance"},
+    {"price": 205.0, "timeframe": "4H", "importance": "high", "label": "4h_support"},
+    {"price": 212.0, "timeframe": "1H", "importance": "normal", "label": "1h_pivot"},
+    {"price": 208.0, "timeframe": "1H", "importance": "normal", "label": "1h_support"},
+    {"price": 210.5, "timeframe": "15M", "importance": "normal", "label": "15m_level"},
+    {"price": 209.0, "timeframe": "15M", "importance": "normal", "label": "15m_support"}
+  ]
+}
