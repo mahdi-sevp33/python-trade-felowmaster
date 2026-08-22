@@ -1,5 +1,5 @@
 #!/bin/sh
-'''exec' "/home/mahdi/Documents/Documents/slap_bot v2/slap_bot_V2/venv-1/bin/python3" "$0" "$@"
+'''exec' "/home/mahdi/Documents/Documents/slap_bot v2/slap_bot_V2/venv-1/bin/python" "$0" "$@"
 ' '''
 # -*- coding: utf-8 -*-
 import re
